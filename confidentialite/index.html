@@ -3,43 +3,82 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Confidentialité – Fiches ZOHDI</title>
+<title>Règles de confidentialité – Fiches ZOHDI</title>
+<meta name="description" content="Règles de confidentialité de l'application Fiches ZOHDI : données collectées, utilisation des données Google (YouTube), conservation, suppression, contact.">
 <style>
-:root{--bg:#f6f7fb;--ink:#1b2340;--a:#1f4fbf}
-@media (prefers-color-scheme:dark){:root{--bg:#141826;--ink:#e8ebf5;--a:#8fb0ff}}
-body{background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;margin:0 auto;padding:24px 16px 48px;max-width:760px}
-a{color:var(--a)}h1{font-size:1.6rem}h2{font-size:1.15rem;margin-top:1.6em}
+:root{--bg:#f6f7fb;--ink:#1b2340;--a:#1f4fbf;--line:#c9cfe0}
+@media (prefers-color-scheme:dark){:root{--bg:#141826;--ink:#e8ebf5;--a:#8fb0ff;--line:#3a425c}}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;margin:0 auto;padding:24px 16px 48px;max-width:780px}
+a{color:var(--a)}h1{font-size:1.6rem}h2{font-size:1.2rem;margin-top:1.8em}h3{font-size:1.05rem;margin-top:1.3em}
+table{border-collapse:collapse;width:100%;margin:8px 0}td,th{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+hr{border:0;border-top:1px solid var(--line);margin:40px 0}
 </style>
 </head>
 <body>
-<h1>Politique de confidentialité — Fiches ZOHDI</h1>
-<p>Les « Fiches ZOHDI » sont des fiches d'évaluation interactives de physique-chimie (Première et Terminale), proposées par M. ZOHDI aux abonnés de la chaîne YouTube <b>Spé physique-chimie avec ZOHDI</b>. Cette page explique quelles données sont utilisées et pourquoi.</p>
+<h1>Règles de confidentialité de l'application « Fiches ZOHDI »</h1>
+<p>Dernière mise à jour : 7 décembre 2026. <a href="#english">English version below.</a></p>
 
-<h2>Données collectées</h2>
+<h2>1. Qui sommes-nous ?</h2>
+<p>« Fiches ZOHDI » est un site éducatif gratuit, sans publicité, créé par M. Tarek ZOHDI, professeur de physique-chimie. Il propose des fiches d'évaluation interactives (Première et Terminale spécialité physique-chimie) réservées aux abonnés de sa chaîne YouTube <b>@SpéphysiquechimieavecZOHDI</b>. Responsable du traitement et contact : M. Tarek ZOHDI, <a href="mailto:eltarekzohdi@gmail.com">eltarekzohdi@gmail.com</a>. Page d'accueil : <a href="https://eltarekzohdi-arch.github.io/fiches/">https://eltarekzohdi-arch.github.io/fiches/</a>.</p>
+
+<h2>2. Données collectées et pourquoi</h2>
+<table>
+<tr><th>Donnée</th><th>Quand</th><th>Pourquoi</th></tr>
+<tr><td>Pseudo choisi par l'élève</td><td>À la première connexion</td><td>Afficher le classement et les badges, sans nom réel.</td></tr>
+<tr><td>Identifiant anonymisé du compte Google (empreinte SHA-256 de l'identifiant de compte, jamais l'adresse e-mail ni le nom)</td><td>Bouton « Je suis abonné(e) »</td><td>Retrouver le code personnel de l'élève et éviter les doublons.</td></tr>
+<tr><td>Résultat de la vérification d'abonnement (abonné ou non) et sa date</td><td>À la connexion, puis au plus tous les 3 jours</td><td>Donner l'accès aux fiches seulement aux abonnés, et le mettre en pause en cas de désabonnement.</td></tr>
+<tr><td>Code d'accès personnel (généré au hasard)</td><td>Après la vérification</td><td>Ouvrir les fiches sans se reconnecter.</td></tr>
+<tr><td>Résultats aux exercices (scores par fiche, questions réussies ou ratées)</td><td>Pendant l'utilisation d'une fiche</td><td>Classement, badges, mode « réviser mes erreurs », statistiques anonymes pour le professeur.</td></tr>
+</table>
+<p>Le nom écrit sur un certificat PDF est saisi sur l'appareil de l'élève : il n'est jamais envoyé ni enregistré. Le formulaire de demande de code par e-mail est désactivé : le site ne collecte plus d'adresse e-mail d'élève. Si l'élève n'est pas abonné, rien n'est enregistré.</p>
+
+<h2>3. Données Google et YouTube</h2>
+<p>Quand l'élève clique sur « Je suis abonné(e) », Google lui demande son accord pour deux autorisations :</p>
 <ul>
-<li><b>Pseudo</b> choisi par l'élève (affiché dans le classement).</li>
-<li><b>Adresse e-mail</b>, seulement si l'élève demande un code par formulaire, pour lui envoyer ce code.</li>
-<li><b>Résultats aux QCM</b> des fiches (score, questions réussies ou ratées), pour le classement, les badges, le mode révision et les statistiques de la classe.</li>
-<li>Si l'élève utilise « Je suis abonné(e) » : un <b>identifiant anonymisé</b> de son compte Google (empreinte chiffrée, jamais l'adresse) et le simple fait qu'il est abonné ou non à la chaîne.</li>
+<li><code>openid</code> : connaître l'identifiant technique du compte, transformé immédiatement en empreinte anonyme ;</li>
+<li><code>https://www.googleapis.com/auth/youtube.readonly</code> (lecture seule) : l'application appelle une seule fois l'API YouTube <code>subscriptions.list</code> avec <code>mine=true</code> et <code>forChannelId</code> égal à l'identifiant de la chaîne de M. ZOHDI. La réponse indique seulement si l'élève est abonné à cette chaîne.</li>
+</ul>
+<p>Aucune autre donnée YouTube ou Google n'est lue, enregistrée, modifiée ou partagée : pas d'historique, pas de playlists, pas d'autres abonnements, pas de vidéos, pas de contacts. Le jeton d'accès Google n'est utilisé que pour cette vérification et n'est pas conservé.</p>
+<p>L'utilisation et le transfert des informations reçues des API Google respectent les <a href="https://developers.google.com/terms/api-services-user-data-policy">règles relatives aux données utilisateur des services d'API Google</a>, y compris les exigences d'utilisation limitée (Limited Use). Les données ne servent jamais à de la publicité, ne sont jamais vendues et ne sont jamais utilisées pour entraîner des modèles d'intelligence artificielle.</p>
+
+<h2>4. Partage</h2>
+<p>Les données ne sont partagées avec personne. Elles sont stockées dans un tableau Google Sheets privé appartenant à M. ZOHDI, traité par un script Google Apps Script qu'il a écrit. Dans le classement, les autres élèves ne voient que les pseudos et les scores.</p>
+
+<h2>5. Conservation et sécurité</h2>
+<p>Les données sont conservées au plus jusqu'à la fin de l'année scolaire en cours, puis effacées. Seul M. ZOHDI a accès au tableau. Les échanges se font en HTTPS.</p>
+
+<h2>6. Tes droits</h2>
+<ul>
+<li>Retirer l'accès à tout moment : <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+<li>Faire supprimer ou corriger tes données, ou obtenir une copie : écris à <a href="mailto:eltarekzohdi@gmail.com">eltarekzohdi@gmail.com</a> avec ton pseudo. Réponse sous 30 jours.</li>
 </ul>
 
-<h2>Utilisation des données Google / YouTube</h2>
-<p>Avec l'autorisation de l'élève, l'application lit uniquement la liste de ses abonnements YouTube (accès en lecture seule <code>youtube.readonly</code>) pour vérifier s'il est abonné à la chaîne. Aucune autre donnée YouTube ou Google n'est lue, conservée, modifiée ou partagée. L'abonnement est revérifié de temps en temps ; en cas de désabonnement, l'accès aux fiches est mis en pause. L'utilisation des informations reçues des API Google respecte les <a href="https://developers.google.com/terms/api-services-user-data-policy">règles relatives aux données utilisateur des services d'API Google</a>, y compris les exigences d'utilisation limitée.</p>
+<h2>7. Âge</h2>
+<p>Le service s'adresse à des lycéens. Les élèves de moins de 15 ans doivent avoir l'accord de leurs parents avant de se connecter.</p>
 
-<h2>Ce que nous ne faisons pas</h2>
+<h2>8. Modifications</h2>
+<p>En cas de changement, cette page est mise à jour et sa date modifiée.</p>
+
+<hr>
+<h1 id="english">Privacy Policy – “Fiches ZOHDI”</h1>
+<p>Last updated: December 7, 2026.</p>
+<h2>Who we are</h2>
+<p>“Fiches ZOHDI” is a free, ad-free educational website made by Tarek ZOHDI, a high-school physics and chemistry teacher. It hosts interactive self-assessment worksheets (French “Première” and “Terminale” physics-chemistry) reserved for subscribers of his YouTube channel <b>@SpéphysiquechimieavecZOHDI</b>. Contact: <a href="mailto:eltarekzohdi@gmail.com">eltarekzohdi@gmail.com</a>.</p>
+<h2>Data we collect</h2>
 <ul>
-<li>Aucune publicité, aucune revente, aucun partage des données avec des tiers.</li>
-<li>Le nom écrit sur un certificat PDF est saisi sur l'appareil de l'élève et n'est jamais envoyé ni enregistré.</li>
+<li>A nickname chosen by the student (shown on the leaderboard, never a real name).</li>
+<li>A pseudonymous identifier: a SHA-256 hash of the Google account ID. We never store the e-mail address or the name.</li>
+<li>Whether the student is subscribed to the teacher's channel, and the date of that check.</li>
+<li>A random personal access code.</li>
+<li>Worksheet results (scores, questions answered correctly or not) for the leaderboard, badges, revision mode and anonymous class statistics.</li>
 </ul>
-
-<h2>Conservation et suppression</h2>
-<p>Les données sont conservées dans un tableau Google privé de M. ZOHDI, au plus jusqu'à la fin de l'année scolaire, puis effacées. Pour faire supprimer ses données avant, il suffit de répondre à l'e-mail contenant son code, ou d'écrire à <b>eltarekzohdi@gmail.com</b>. L'élève peut aussi retirer à tout moment l'accès donné à l'application dans les paramètres de son compte Google (<a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>).</p>
-
-<h2>Âge</h2>
-<p>Le service s'adresse à des lycéens. Les élèves de moins de 15 ans doivent avoir l'accord de leurs parents.</p>
-
-<h2>Contact</h2>
-<p>M. ZOHDI — eltarekzohdi@gmail.com — <a href="../">retour aux fiches</a></p>
-<p style="font-size:.9rem;opacity:.75">Dernière mise à jour : 23 novembre 2026.</p>
+<h2>Google user data</h2>
+<p>We request <code>openid</code> and <code>https://www.googleapis.com/auth/youtube.readonly</code>. We make one call to the YouTube Data API <code>subscriptions.list</code> with <code>mine=true</code> and <code>forChannelId</code> set to the teacher's channel ID, only to know whether the user is subscribed to that channel. We do not read, store, modify or share any other YouTube or Google data. The access token is used for this single check and is not stored. The subscription is re-checked at most every 3 days so access is paused if the student unsubscribes.</p>
+<p>Our use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. Google user data is never used for advertising, never sold, never shared with third parties and never used to train AI models.</p>
+<h2>Storage, retention, deletion</h2>
+<p>Data is stored in the teacher's private Google Sheet, processed by his own Google Apps Script, and deleted at the end of each school year at the latest. Users can revoke access at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a> and request access, correction or deletion of their data by e-mail; we answer within 30 days.</p>
+<h2>Children</h2>
+<p>The service is intended for high-school students. Students under 15 need their parents' consent.</p>
+<p><a href="../">← Retour aux fiches / Back to the worksheets</a></p>
 </body>
 </html>
