@@ -26,7 +26,7 @@ input{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:8p
   <p class="mute">Le certificat d’un niveau se débloque quand tu as obtenu le badge de chacun de ses chapitres (au moins 80 % sur l'ensemble de la fiche).</p>
   <div id="zone" class="carte">
     <p>Choisis ton niveau :</p>
-    <div class="choix"><button class="btn" data-n="terminale" type="button">Terminale</button><button class="btn" data-n="premiere" type="button">Première</button></div>
+    <div class="choix"><button class="btn" data-n="terminale" type="button">Terminale</button><button class="btn" data-n="premiere" type="button">Première</button><button class="btn" data-n="seconde" type="button">Seconde</button><button class="btn" data-n="es-premiere" type="button">Ens. scientifique 1re</button><button class="btn" data-n="es-terminale" type="button">Ens. scientifique Terminale</button></div>
     <div id="msg" style="margin-top:12px"></div>
   </div>
 </main>
@@ -34,7 +34,7 @@ input{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:8p
 <script>
 (function(){
 "use strict";
-var API="https://script.google.com/macros/s/AKfycbwEoUjW-6yFBMTPgIItsZAgeQWitiPBlH6GVbw0-LC__bY2452rpO-5m_yfslA-EbV4dQ/exec",NOMS={premiere:"Première spécialité physique-chimie",terminale:"Terminale spécialité physique-chimie"};
+var API="https://script.google.com/macros/s/AKfycbwEoUjW-6yFBMTPgIItsZAgeQWitiPBlH6GVbw0-LC__bY2452rpO-5m_yfslA-EbV4dQ/exec",NOMS={premiere:"Première spécialité physique-chimie",terminale:"Terminale spécialité physique-chimie",seconde:"Seconde physique-chimie","es-premiere":"Enseignement scientifique - Première","es-terminale":"Enseignement scientifique - Terminale"};
 var zone=document.getElementById("zone"),code=null;try{code=localStorage.getItem("mlsCode");}catch(e){}
 function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
 function msg(t,cls){var m=document.getElementById("msg");m.className=cls||"";m.innerHTML=t;}
