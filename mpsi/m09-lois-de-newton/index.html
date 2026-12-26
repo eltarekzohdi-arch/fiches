@@ -155,7 +155,7 @@ $("btnGoogle").addEventListener("click",function(){
         else msg("msgGoogle",r.erreur||"Vérification impossible.");
       }).catch(function(){msg("msgGoogle","Pas de connexion au serveur.");});
     }});
-    if(/[?&]tournage=1(&|$)/.test(location.search))client.requestAccessToken({prompt:"consent"});else client.requestAccessToken();
+    if(/[?&]tournage=1(&|$)/.test(location.search))client.requestAccessToken({prompt:"consent select_account"});else client.requestAccessToken();
   }
   if(window.google&&google.accounts&&google.accounts.oauth2)return lancer();
   var s=document.createElement("script");s.src="https://accounts.google.com/gsi/client";s.onload=lancer;
