@@ -55,7 +55,7 @@ if(!code){zone.innerHTML='<p>Ouvre d’abord une fiche avec ton code d’accès 
 
 function accueil(){
   zone.innerHTML='<p>Quelles questions veux-tu revoir ?</p><div class="choix">'+
-   '<button class="btn" data-n="terminale">Terminale</button><button class="btn" data-n="premiere">Première</button><button class="btn" data-n="seconde">Seconde</button><button class="btn" data-n="es-premiere">Ens. scientifique 1re</button><button class="btn" data-n="es-terminale">Ens. scientifique Terminale</button><button class="btn" data-n="">Tout</button></div>';
+   '<button class="btn" data-n="terminale">Terminale</button><button class="btn" data-n="premiere">Première</button><button class="btn" data-n="seconde">Seconde</button><button class="btn" data-n="es-premiere">Ens. scientifique 1re</button><button class="btn" data-n="es-terminale">Ens. scientifique Terminale</button><button class="btn" data-n="mpsi">MPSI</button><button class="btn" data-n="">Tout</button></div>';
   [].forEach.call(zone.querySelectorAll("[data-n]"),function(b){b.onclick=function(){charger(b.getAttribute("data-n"));};});
 }
 var Q=[],i=0,justes=0,total=0;
