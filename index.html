@@ -1,108 +1,128 @@
 <!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Fiches ZOHDI – Fiches d'évaluation interactives de physique-chimie</title>
 <meta name="description" content="Fiches ZOHDI : site éducatif gratuit de fiches d'évaluation interactives de physique-chimie et d'enseignement scientifique, de la Seconde à la Terminale, réservé aux abonnés de la chaîne YouTube de M. ZOHDI.">
-<style>:root{--bg:#f6f7fb;--ink:#1b2340;--a:#1f4fbf;--card:#fff;--line:#c9cfe0}@media (prefers-color-scheme:dark){:root{--bg:#141826;--ink:#e8ebf5;--a:#8fb0ff;--card:#1d2336;--line:#3a425c}}body{background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,sans-serif;margin:0 auto;padding:24px 16px;max-width:820px}a{color:var(--a)}h1{font-size:1.8rem;margin-bottom:4px}li{margin:4px 0}.carte{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:16px 0}</style></head><body>
+<style>:root{--bg:#f6f7fb;--ink:#1b2340;--a:#1f4fbf;--card:#fff;--line:#c9cfe0;--mut:#55607f;--sel:#1b2340;--selt:#fff}@media (prefers-color-scheme:dark){:root{--bg:#141826;--ink:#e8ebf5;--a:#8fb0ff;--card:#1d2336;--line:#3a425c;--mut:#a9b2cc;--sel:#8fb0ff;--selt:#141826}}
+*{box-sizing:border-box}body{background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif;margin:0 auto;padding:16px;max-width:820px}a{color:var(--a)}h1{font-size:1.6rem;margin:4px 0}.sous{margin:0 0 12px;color:var(--mut)}
+.outils{position:sticky;top:0;background:var(--bg);padding:8px 0;z-index:2}.niv{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}.niv button{font:inherit;font-weight:600;min-height:44px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);cursor:pointer;padding:4px 2px}.niv button[aria-pressed=true]{background:var(--sel);color:var(--selt);border-color:var(--sel)}
+@media (max-width:420px){.niv button{font-size:.9rem}}
+#q{width:100%;font:inherit;min-height:44px;margin-top:8px;padding:8px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink)}#q::placeholder{color:var(--mut)}
+h2{font-size:1.1rem;margin:20px 0 8px}ul{list-style:none;padding:0;margin:0;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}ul li+li{border-top:1px solid var(--line)}ul a{display:flex;align-items:center;gap:12px;min-height:48px;padding:8px 14px;text-decoration:none;color:var(--ink)}ul a:hover,ul a:focus-visible{background:var(--bg);color:var(--a)}.n{flex:0 0 36px;text-align:center;font-weight:700;color:var(--a)}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--a);outline-offset:-2px}[hidden]{display:none!important}.liens{display:flex;flex-wrap:wrap;gap:4px 18px;margin:20px 0}.liens a{padding:8px 0}.carte{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:16px 0}.carte li{margin:4px 0}.carte ol{padding-left:22px}</style></head><body>
 <h1>Fiches ZOHDI</h1>
-<p style="margin-top:0;font-size:1.1rem"><b>Fiches d'évaluation interactives de physique-chimie</b> (Seconde, Première, Terminale et MPSI), avec l'enseignement scientifique et un chapitre de maths, par M. Tarek ZOHDI, professeur de physique-chimie.</p>
+<p class="sous">Fiches d'évaluation interactives de physique-chimie, gratuites pour les abonnés de la chaîne YouTube <a href="https://www.youtube.com/@Sp%C3%A9physiquechimieavecZOHDI">@SpéphysiquechimieavecZOHDI</a>.</p>
+<div class="outils" hidden><div class="niv" role="group" aria-label="Choisir son niveau"><button type="button" data-n="seconde">Seconde</button><button type="button" data-n="premiere">Première</button><button type="button" data-n="terminale">Terminale</button><button type="button" data-n="mpsi">MPSI</button></div>
+<input id="q" type="search" placeholder="Chercher un chapitre : titrage, Newton…" aria-label="Chercher un chapitre" autocomplete="off"></div>
+<p id="vide" hidden>Aucune fiche ne correspond. Essaie un autre mot.</p>
+<section data-niv="seconde"><h2>Seconde · physique-chimie</h2><ul>
+<li><a href="seconde/s01-corps-purs-melanges/"><span class="n">1</span><span>Corps purs et mélanges</span></a></li>
+<li><a href="seconde/s02-solutions-aqueuses/"><span class="n">2</span><span>Solutions aqueuses</span></a></li>
+<li><a href="seconde/s03-atome-element-chimique/"><span class="n">3</span><span>De l’atome à l’élément chimique</span></a></li>
+<li><a href="seconde/s04-entites-stables/"><span class="n">4</span><span>Vers des entités plus stables</span></a></li>
+<li><a href="seconde/s05-quantite-matiere/"><span class="n">5</span><span>Quantité de matière</span></a></li>
+<li><a href="seconde/s06-transformations-physiques/"><span class="n">6</span><span>Les transformations physiques</span></a></li>
+<li><a href="seconde/s07-transformation-chimique/"><span class="n">7</span><span>Transformation chimique</span></a></li>
+<li><a href="seconde/s08-transformation-nucleaire/"><span class="n">8</span><span>Transformation nucléaire</span></a></li>
+<li><a href="seconde/s09-description-mouvements/"><span class="n">9</span><span>Description des mouvements</span></a></li>
+<li><a href="seconde/s10-action-mecanique/"><span class="n">10</span><span>Modéliser une action mécanique</span></a></li>
+<li><a href="seconde/s11-principe-inertie/"><span class="n">11</span><span>Principe d’inertie</span></a></li>
+<li><a href="seconde/s12-emission-son/"><span class="n">12</span><span>Émission et perception d’un son</span></a></li>
+<li><a href="seconde/s13-spectres-emission/"><span class="n">13</span><span>Spectres d’émission</span></a></li>
+<li><a href="seconde/s14-refraction-reflexion/"><span class="n">14</span><span>Réfraction et réflexion de la lumière</span></a></li>
+</ul></section>
+<section data-niv="premiere"><h2>Première · spécialité physique-chimie</h2><ul>
+<li><a href="premiere/p01-la-mole/"><span class="n">1</span><span>La mole</span></a></li>
+<li><a href="premiere/p02-le-dosage-par-etalonnage/"><span class="n">2</span><span>Le dosage par étalonnage</span></a></li>
+<li><a href="premiere/p03-oxydoreduction/"><span class="n">3</span><span>Réactions d’oxydoréduction</span></a></li>
+<li><a href="premiere/p04-tableau-avancement/"><span class="n">4</span><span>Tableau d’avancement</span></a></li>
+<li><a href="premiere/p05-titrage-colorimetrique/"><span class="n">5</span><span>Titrage colorimétrique</span></a></li>
+<li><a href="premiere/p06-structure-et-polarite/"><span class="n">6</span><span>Structure et polarité</span></a></li>
+<li><a href="premiere/p07-cohesion-de-la-matiere/"><span class="n">7</span><span>Cohésion de la matière</span></a></li>
+<li><a href="premiere/p08-structure-des-entites-organiques/"><span class="n">8</span><span>Structure des entités organiques</span></a></li>
+<li><a href="premiere/p09-synthese-organique/"><span class="n">9</span><span>Synthèse d’espèces chimiques organiques</span></a></li>
+<li><a href="premiere/p10-combustions/"><span class="n">10</span><span>Combustions</span></a></li>
+<li><a href="premiere/p11-interactions-et-champs/"><span class="n">11</span><span>Interactions et champs</span></a></li>
+<li><a href="premiere/p12-mouvement-d-un-systeme/"><span class="n">12</span><span>Mouvement d’un système</span></a></li>
+<li><a href="premiere/p13-energie-electrique/"><span class="n">13</span><span>Aspects énergétiques des phénomènes électriques</span></a></li>
+<li><a href="premiere/p14-energie-mecanique/"><span class="n">14</span><span>Aspects énergétiques des phénomènes mécaniques</span></a></li>
+<li><a href="premiere/p15-ondes-mecaniques/"><span class="n">15</span><span>Ondes mécaniques</span></a></li>
+<li><a href="premiere/p16-images-couleurs/"><span class="n">16</span><span>Images et couleurs</span></a></li>
+<li><a href="premiere/p17-lumiere-onde-particule/"><span class="n">17</span><span>Description ondulatoire et particulaire de la lumière</span></a></li>
+<li><a href="premiere/p18-fluides-au-repos/"><span class="n">18</span><span>Fluides au repos</span></a></li>
+</ul></section>
+<section data-niv="premiere"><h2>Première · enseignement scientifique</h2><ul>
+<li><a href="es-premiere/es01-elements-chimiques/"><span class="n">1</span><span>Un niveau d’organisation : les éléments chimiques</span></a></li>
+<li><a href="es-premiere/es02-cristaux/"><span class="n">2</span><span>Des édifices ordonnés : les cristaux</span></a></li>
+<li><a href="es-premiere/es03-rayonnement-solaire/"><span class="n">3</span><span>Le rayonnement solaire</span></a></li>
+<li><a href="es-premiere/es04-bilan-radiatif/"><span class="n">4</span><span>Le bilan radiatif terrestre</span></a></li>
+<li><a href="es-premiere/es05-terre-univers/"><span class="n">5</span><span>La Terre dans l’Univers</span></a></li>
+<li><a href="es-premiere/es06-son-vibratoire/"><span class="n">6</span><span>Le son, phénomène vibratoire</span></a></li>
+<li><a href="es-premiere/es07-musique-nombres/"><span class="n">7</span><span>La musique ou l’art de faire entendre les nombres</span></a></li>
+<li><a href="es-premiere/es08-son-numerique/"><span class="n">8</span><span>Le son, une information à coder</span></a></li>
+</ul></section>
+<section data-niv="premiere"><h2>Première · spécialité mathématiques</h2><ul>
+<li><a href="maths-premiere/m03-second-degre/"><span class="n">3</span><span>Second degré</span></a></li>
+</ul></section>
+<section data-niv="terminale"><h2>Terminale · spécialité physique-chimie</h2><ul>
+<li><a href="terminale/ch01-transformations-acide-base/"><span class="n">1</span><span>Transformations acide-base</span></a></li>
+<li><a href="terminale/ch02-methodes-physiques-d-analyse/"><span class="n">2</span><span>Méthodes physiques d’analyse</span></a></li>
+<li><a href="terminale/ch03-methodes-chimiques-d-analyse/"><span class="n">3</span><span>Méthodes chimiques d’analyse</span></a></li>
+<li><a href="terminale/ch04-modelisation-macroscopique-evolution/"><span class="n">4</span><span>Modélisation macroscopique de l’évolution d’un système</span></a></li>
+<li><a href="terminale/ch05-modelisation-microscopique-evolution/"><span class="n">5</span><span>Modélisation microscopique de l’évolution d’un système</span></a></li>
+<li><a href="terminale/ch06-transformation-nucleaire/"><span class="n">6</span><span>Évolution d’un système, siège d’une transformation nucléaire</span></a></li>
+<li><a href="terminale/ch07-sens-d-evolution-spontanee/"><span class="n">7</span><span>Sens d’évolution spontanée d’un système chimique</span></a></li>
+<li><a href="terminale/ch08-force-des-acides-et-des-bases/"><span class="n">8</span><span>Force des acides et des bases</span></a></li>
+<li><a href="terminale/ch09-forcer-evolution-systeme/"><span class="n">9</span><span>Forcer l’évolution d’un système</span></a></li>
+<li><a href="terminale/ch10-syntheses-organiques/"><span class="n">10</span><span>Synthèses organiques</span></a></li>
+<li><a href="terminale/ch11-mouvement-et-2e-loi-de-newton/"><span class="n">11</span><span>Mouvement et deuxième loi de Newton</span></a></li>
+<li><a href="terminale/ch12-mouvement-dans-un-champ-uniforme/"><span class="n">12</span><span>Mouvement dans un champ uniforme</span></a></li>
+<li><a href="terminale/ch13-mouvement-dans-un-champ-de-gravitation/"><span class="n">13</span><span>Mouvement dans un champ de gravitation</span></a></li>
+<li><a href="terminale/ch14-ecoulement-d-un-fluide/"><span class="n">14</span><span>Modélisation de l’écoulement d’un fluide</span></a></li>
+<li><a href="terminale/ch15-premier-principe-thermodynamique/"><span class="n">15</span><span>Premier principe de la thermodynamique et bilan énergétique</span></a></li>
+<li><a href="terminale/ch16-transferts-thermiques/"><span class="n">16</span><span>Transferts thermiques</span></a></li>
+<li><a href="terminale/ch17-sons-et-effet-doppler/"><span class="n">17</span><span>Sons et effet Doppler</span></a></li>
+<li><a href="terminale/ch18-diffraction-interferences/"><span class="n">18</span><span>Diffraction et interférences</span></a></li>
+<li><a href="terminale/ch19-lunette-astronomique/"><span class="n">19</span><span>Lunette astronomique</span></a></li>
+<li><a href="terminale/ch20-lumiere-flux-de-photons/"><span class="n">20</span><span>La lumière : un flux de photons</span></a></li>
+<li><a href="terminale/ch21-dynamique-dipole-rc/"><span class="n">21</span><span>Dynamique du dipôle RC</span></a></li>
+</ul></section>
+<section data-niv="terminale"><h2>Terminale · enseignement scientifique</h2><ul>
+<li><a href="es-terminale/tes01-systeme-climatique/"><span class="n">1</span><span>La complexité du système climatique</span></a></li>
+<li><a href="es-terminale/tes02-energie-futur-climatique/"><span class="n">2</span><span>Énergie, choix de développement et futur climatique</span></a></li>
+<li><a href="es-terminale/tes03-energie-electrique/"><span class="n">3</span><span>Deux siècles d’énergie électrique</span></a></li>
+<li><a href="es-terminale/tes04-atouts-electricite/"><span class="n">4</span><span>Les atouts de l’électricité</span></a></li>
+</ul></section>
+<section data-niv="terminale"><h2>Terminale · Grand oral</h2><ul>
+<li><a href="grand-oral/ch21-dipole-rc/"><span class="n">🎤</span><span>Sujet clé en main : dynamique du dipôle RC (chapitre 21)</span></a></li>
+</ul></section>
+<section data-niv="mpsi"><h2>MPSI · physique</h2><ul>
+<li><a href="mpsi/m03-circuits-premier-ordre/"><span class="n">M03</span><span>Circuits linéaires du premier ordre</span></a></li>
+<li><a href="mpsi/m04-oscillateurs-libres/"><span class="n">M04</span><span>Oscillateurs libres et régimes transitoires du deuxième ordre</span></a></li>
+<li><a href="mpsi/m05-oscillateur-force-resonance/"><span class="n">M05</span><span>Oscillateur en régime sinusoïdal forcé et résonance</span></a></li>
+<li><a href="mpsi/m06-filtrage-lineaire/"><span class="n">M06</span><span>Filtrage linéaire</span></a></li>
+<li><a href="mpsi/m07-propagation-interferences/"><span class="n">M07</span><span>Propagation d’un signal et interférences</span></a></li>
+<li><a href="mpsi/m08-cinematique-du-point/"><span class="n">M08</span><span>Description et paramétrage du mouvement d’un point</span></a></li>
+<li><a href="mpsi/m09-lois-de-newton/"><span class="n">M09</span><span>Lois de Newton</span></a></li>
+<li><a href="mpsi/m10-approche-energetique/"><span class="n">M10</span><span>Approche énergétique du mouvement d’un point matériel</span></a></li>
+<li><a href="mpsi/m11-particules-chargees/"><span class="n">M11</span><span>Mouvement de particules chargées dans des champs électrique et magnétique uniformes</span></a></li>
+<li><a href="mpsi/m12-moment-cinetique/"><span class="n">M12</span><span>Moment cinétique</span></a></li>
+<li><a href="mpsi/m13-forces-centrales/"><span class="n">M13</span><span>Mouvements dans un champ de force centrale conservatif</span></a></li>
+<li><a href="mpsi/m14-mouvement-solide/"><span class="n">M14</span><span>Mouvement d’un solide</span></a></li>
+<li><a href="mpsi/m15-systeme-equilibre/"><span class="n">M15</span><span>Descriptions microscopique et macroscopique d’un système à l’équilibre</span></a></li>
+<li><a href="mpsi/m16-energie-echangee/"><span class="n">M16</span><span>Énergie échangée par un système au cours d’une transformation</span></a></li>
+</ul></section>
+<p class="liens"><a href="revision/">🔁 Réviser mes erreurs (mode révision bac)</a><a href="certificat/">📜 Mon certificat</a><a href="confidentialite/">🔒 Confidentialité</a></p>
 <div class="carte">
 <h2 style="margin-top:0;font-size:1.2rem">À quoi sert Fiches ZOHDI ?</h2>
 <p>Fiches ZOHDI est un site éducatif <b>gratuit et sans publicité</b>. Chaque fiche permet à l'élève de s'entraîner seul sur un chapitre du programme : QCM corrigés, vrai/faux, exercices guidés étape par étape, score sur toute la fiche, classement par pseudo, badges, mode « réviser mes erreurs » et certificat de réussite. Les fiches sont un bonus réservé aux abonnés de la chaîne YouTube <a href="https://www.youtube.com/@Sp%C3%A9physiquechimieavecZOHDI">@SpéphysiquechimieavecZOHDI</a>.</p>
 <h2 style="font-size:1.2rem">Comment ça marche ?</h2>
-<ol><li>Choisis une fiche dans la liste ci-dessous (la liste est publique).</li>
+<ol><li>Choisis une fiche dans la liste ci-dessus (la liste est publique).</li>
 <li>Clique sur « Je suis abonné(e) ». Fiches ZOHDI te demande de te connecter avec Google.</li>
 <li>Avec ton accord, l'application vérifie <b>uniquement</b> si tu es abonné(e) à la chaîne (accès YouTube en lecture seule). À part une empreinte anonyme de ton compte, qui sert à retrouver ton code, aucune autre donnée Google n'est conservée.</li>
 <li>Si tu es abonné(e), la fiche s'ouvre et un code personnel t'est attribué.</li></ol>
 <p>Détails : <a href="confidentialite/">Règles de confidentialité de Fiches ZOHDI</a> · Contact : <a href="mailto:eltarekzohdi@gmail.com">eltarekzohdi@gmail.com</a></p>
 </div>
 <p lang="en" style="font-size:.95rem"><b>In English:</b> Fiches ZOHDI is a free, ad-free educational website with interactive physics-chemistry worksheets for French high-school students, made by teacher Tarek ZOHDI. The worksheets are reserved for subscribers of his YouTube channel. Google Sign-In is used only to check, in read-only mode, whether the student is subscribed to this channel; apart from an anonymous hash of the account ID, used to find the student's access code, no other Google data is stored. See our <a href="confidentialite/#english">Privacy Policy</a>.</p>
-<p><a href="revision/">🔁 Réviser mes erreurs (mode révision bac)</a> · <a href="certificat/">📜 Mon certificat</a> · <a href="confidentialite/">🔒 Confidentialité</a></p>
-<h2>🎤 Grand oral</h2><p>Sujets clés en main, plan minuté, expérience et questions du jury. Aperçu libre, document complet réservé aux abonnés.</p><ul>
-<li><a href="grand-oral/ch21-dipole-rc/">Grand oral &#183; Ch21 Dynamique du dip&#244;le RC</a> <small>(Terminale)</small></li>
-</ul>
-<h2>Première spécialité</h2><ul>
-<li><a href="premiere/p01-la-mole/">La mole [NIVEAU EXPERT]</a></li>
-<li><a href="premiere/p02-le-dosage-par-etalonnage/">Le dosage par &#233;talonnage [NIVEAU EXPERT]</a></li>
-<li><a href="premiere/p03-oxydoreduction/">R&#233;actions d’oxydor&#233;duction</a></li>
-<li><a href="premiere/p04-tableau-avancement/">Tableau d’avancement</a></li>
-<li><a href="premiere/p05-titrage-colorimetrique/">Titrage colorim&#233;trique</a></li>
-<li><a href="premiere/p06-structure-et-polarite/">Structure et polarit&#233;</a></li>
-<li><a href="premiere/p07-cohesion-de-la-matiere/">Coh&#233;sion de la mati&#232;re</a></li>
-<li><a href="premiere/p08-structure-des-entites-organiques/">Structure des entit&#233;s organiques</a></li>
-<li><a href="premiere/p09-synthese-organique/">Synth&#232;se d’esp&#232;ces chimiques organiques</a></li>
-<li><a href="premiere/p10-combustions/">Combustions</a></li>
-<li><a href="premiere/p11-interactions-et-champs/">Interactions et champs</a></li>
-<li><a href="premiere/p12-mouvement-d-un-systeme/">Mouvement d’un syst&#232;me</a></li>
-<li><a href="premiere/p13-energie-electrique/">Aspects &#233;nerg&#233;tiques des ph&#233;nom&#232;nes &#233;lectriques</a></li>
-<li><a href="premiere/p14-energie-mecanique/">Aspects &#233;nerg&#233;tiques des ph&#233;nom&#232;nes m&#233;caniques</a></li>
-<li><a href="premiere/p15-ondes-mecaniques/">Ondes m&#233;caniques</a></li>
-<li><a href="premiere/p16-images-couleurs/">Images et couleurs</a></li>
-<li><a href="premiere/p17-lumiere-onde-particule/">Description ondulatoire et particulaire de la lumi&#232;re</a></li>
-<li><a href="premiere/p18-fluides-au-repos/">Fluides au repos</a></li>
-</ul><h2>Terminale spécialité</h2><ul>
-<li><a href="terminale/ch01-transformations-acide-base/">Transformations acide-base [NIVEAU EXPERT]</a></li>
-<li><a href="terminale/ch02-methodes-physiques-d-analyse/">M&#233;thodes physiques d&#39;analyse</a></li>
-<li><a href="terminale/ch03-methodes-chimiques-d-analyse/">M&#233;thodes chimiques d&#39;analyse</a></li>
-<li><a href="terminale/ch04-modelisation-macroscopique-evolution/">Mod&#233;lisation macroscopique de l&#39;&#233;volution d&#39;un syst&#232;me [NIVEAU EXPERT]</a></li>
-<li><a href="terminale/ch05-modelisation-microscopique-evolution/">Mod&#233;lisation microscopique de l&#39;&#233;volution d&#39;un syst&#232;me [NIVEAU EXPERT]</a></li>
-<li><a href="terminale/ch06-transformation-nucleaire/">&#201;volution d&#39;un syst&#232;me, si&#232;ge d&#39;une transformation nucl&#233;aire [NIVEAU EXPERT]</a></li>
-<li><a href="terminale/ch07-sens-d-evolution-spontanee/">Sens d&#39;&#233;volution spontan&#233;e d&#39;un syst&#232;me chimique</a></li>
-<li><a href="terminale/ch08-force-des-acides-et-des-bases/">Force des acides et des bases</a></li>
-<li><a href="terminale/ch09-forcer-evolution-systeme/">Forcer l&#39;&#233;volution d&#39;un syst&#232;me [NIVEAU EXPERT]</a></li>
-<li><a href="terminale/ch10-syntheses-organiques/">Synth&#232;ses organiques [NIVEAU EXPERT]</a></li>
-<li><a href="terminale/ch11-mouvement-et-2e-loi-de-newton/">Mouvement et deuxi&#232;me loi de Newton</a></li>
-<li><a href="terminale/ch12-mouvement-dans-un-champ-uniforme/">Mouvement dans un champ uniforme</a></li>
-<li><a href="terminale/ch13-mouvement-dans-un-champ-de-gravitation/">Mouvement dans un champ de gravitation</a></li>
-<li><a href="terminale/ch14-ecoulement-d-un-fluide/">Mod&#233;lisation de l&#39;&#233;coulement d&#39;un fluide</a></li>
-<li><a href="terminale/ch15-premier-principe-thermodynamique/">Premier principe de la thermodynamique et bilan &#233;nerg&#233;tique</a></li>
-<li><a href="terminale/ch16-transferts-thermiques/">Transferts thermiques</a></li>
-<li><a href="terminale/ch17-sons-et-effet-doppler/">Sons et effet Doppler [NIVEAU EXPERT]</a></li>
-<li><a href="terminale/ch18-diffraction-interferences/">Diffraction et interf&#233;rences</a></li>
-<li><a href="terminale/ch19-lunette-astronomique/">Lunette astronomique [NIVEAU EXPERT]</a></li>
-<li><a href="terminale/ch20-lumiere-flux-de-photons/">La lumi&#232;re : un flux de photons [NIVEAU EXPERT]</a></li>
-<li><a href="terminale/ch21-dynamique-dipole-rc/">Dynamique du dip&#244;le RC [NIVEAU EXPERT]</a></li>
-</ul><h2>Seconde</h2><ul>
-<li><a href="seconde/s01-corps-purs-melanges/">Corps purs et m&#233;langes</a></li>
-<li><a href="seconde/s02-solutions-aqueuses/">Solutions aqueuses</a></li>
-<li><a href="seconde/s03-atome-element-chimique/">De l&#39;atome &#224; l&#39;&#233;l&#233;ment chimique</a></li>
-<li><a href="seconde/s04-entites-stables/">Vers des entit&#233;s plus stables</a></li>
-<li><a href="seconde/s05-quantite-matiere/">Quantit&#233; de mati&#232;re</a></li>
-<li><a href="seconde/s06-transformations-physiques/">Les transformations physiques</a></li>
-<li><a href="seconde/s07-transformation-chimique/">Transformation chimique</a></li>
-<li><a href="seconde/s08-transformation-nucleaire/">Transformation nucl&#233;aire</a></li>
-<li><a href="seconde/s09-description-mouvements/">Description des mouvements</a></li>
-<li><a href="seconde/s10-action-mecanique/">Mod&#233;liser une action m&#233;canique</a></li>
-<li><a href="seconde/s11-principe-inertie/">Principe d&#39;inertie</a></li>
-<li><a href="seconde/s12-emission-son/">&#201;mission et perception d&#39;un son</a></li>
-<li><a href="seconde/s13-spectres-emission/">Spectres d&#39;&#233;mission</a></li>
-<li><a href="seconde/s14-refraction-reflexion/">R&#233;fraction et r&#233;flexion de la lumi&#232;re</a></li>
-</ul><h2>Enseignement scientifique – Première</h2><ul>
-<li><a href="es-premiere/es01-elements-chimiques/">Un niveau d&#39;organisation : les &#233;l&#233;ments chimiques</a></li>
-<li><a href="es-premiere/es02-cristaux/">Des &#233;difices ordonn&#233;s : les cristaux</a></li>
-<li><a href="es-premiere/es03-rayonnement-solaire/">Le rayonnement solaire</a></li>
-<li><a href="es-premiere/es04-bilan-radiatif/">Le bilan radiatif terrestre</a></li>
-<li><a href="es-premiere/es05-terre-univers/">La Terre dans l&#39;Univers</a></li>
-<li><a href="es-premiere/es06-son-vibratoire/">Le son, ph&#233;nom&#232;ne vibratoire</a></li>
-<li><a href="es-premiere/es07-musique-nombres/">La musique ou l&#39;art de faire entendre les nombres</a></li>
-<li><a href="es-premiere/es08-son-numerique/">Le son, une information &#224; coder</a></li>
-</ul><h2>Enseignement scientifique – Terminale</h2><ul>
-<li><a href="es-terminale/tes01-systeme-climatique/">La complexit&#233; du syst&#232;me climatique</a></li>
-<li><a href="es-terminale/tes02-energie-futur-climatique/">&#201;nergie, choix de d&#233;veloppement et futur climatique</a></li>
-<li><a href="es-terminale/tes03-energie-electrique/">Deux si&#232;cles d’&#233;nergie &#233;lectrique</a></li>
-<li><a href="es-terminale/tes04-atouts-electricite/">Les atouts de l’&#233;lectricit&#233;</a></li>
-</ul><h2>Mathématiques – Première spécialité</h2><ul>
-<li><a href="maths-premiere/m03-second-degre/">Second degr&#233;</a></li>
-</ul><h2>MPSI – Physique</h2><ul>
-<li><a href="mpsi/m03-circuits-premier-ordre/">M03 &#183; Circuits lin&#233;aires du premier ordre</a></li>
-<li><a href="mpsi/m04-oscillateurs-libres/">M04 &#183; Oscillateurs libres et r&#233;gimes transitoires du deuxi&#232;me ordre</a></li>
-<li><a href="mpsi/m05-oscillateur-force-resonance/">M05 &#183; Oscillateur en r&#233;gime sinuso&#239;dal forc&#233; et r&#233;sonance</a></li>
-<li><a href="mpsi/m06-filtrage-lineaire/">M06 &#183; Filtrage lin&#233;aire</a></li>
-<li><a href="mpsi/m07-propagation-interferences/">M07 &#183; Propagation d’un signal et interf&#233;rences</a></li>
-<li><a href="mpsi/m08-cinematique-du-point/">M08 &#183; Description et param&#233;trage du mouvement d’un point</a></li>
-<li><a href="mpsi/m09-lois-de-newton/">M09 &#183; Lois de Newton</a></li>
-<li><a href="mpsi/m10-approche-energetique/">M10 &#183; Approche &#233;nerg&#233;tique du mouvement d’un point mat&#233;riel</a></li>
-<li><a href="mpsi/m11-particules-chargees/">M11 &#183; Mouvement de particules charg&#233;es dans des champs &#233;lectrique et magn&#233;tique uniformes</a></li>
-<li><a href="mpsi/m12-moment-cinetique/">M12 &#183; Moment cin&#233;tique</a></li>
-<li><a href="mpsi/m13-forces-centrales/">M13 &#183; Mouvements dans un champ de force centrale conservatif</a></li>
-<li><a href="mpsi/m14-mouvement-solide/">M14 &#183; Mouvement d’un solide</a></li>
-<li><a href="mpsi/m15-systeme-equilibre/">M15 &#183; Descriptions microscopique et macroscopique d’un syst&#232;me &#224; l’&#233;quilibre</a></li>
-<li><a href="mpsi/m16-energie-echangee/">M16 &#183; &#201;nergie &#233;chang&#233;e par un syst&#232;me au cours d’une transformation</a></li>
-</ul></body></html>
+<script>(function(){var b=[].slice.call(document.querySelectorAll('.niv button')),s=[].slice.call(document.querySelectorAll('section[data-niv]')),q=document.getElementById('q'),v=document.getElementById('vide'),niv='';
+function net(x){return x.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/\u2019/g,"'").toLowerCase()}
+function maj(){var m=net(q.value).split(/\s+/).filter(Boolean),tot=0;s.forEach(function(e){var k=0,t=net(e.querySelector('h2').textContent);[].forEach.call(e.querySelectorAll('li'),function(l){var c=t+' '+net(l.textContent),ok=m.every(function(w){return /^\d+$/.test(w)?new RegExp('(^|\\D)0*'+w+'(\\D|$)').test(c):(c+' '+l.firstChild.getAttribute('href')).indexOf(w)>=0});l.hidden=!ok;if(ok)k++});e.hidden=!k||(!m.length&&niv&&e.dataset.niv!==niv);if(!e.hidden)tot+=k});v.hidden=tot>0;b.forEach(function(x){x.setAttribute('aria-pressed',String(!m.length&&x.dataset.n===niv))})}
+b.forEach(function(x){x.onclick=function(){niv=(niv===x.dataset.n&&!q.value)?'':x.dataset.n;q.value='';try{localStorage.setItem('fiches_niveau',niv)}catch(e){}maj()}});q.oninput=maj;try{niv=localStorage.getItem('fiches_niveau')||''}catch(e){}if(!b.some(function(x){return x.dataset.n===niv}))niv='';document.querySelector('.outils').hidden=false;maj()})()</script>
+</body></html>
